@@ -1,7 +1,7 @@
 # Useful Hacks
 
 Useful tips and tricks for everyday tech and internet use, published at
-<https://tiennm99dev.github.io/usefulhacks/>.
+<https://tiennm99.github.io/usefulhacks/>.
 
 Built with [Hugo](https://gohugo.io) and the
 [Hextra](https://github.com/imfing/hextra) theme, loaded as a Hugo module.

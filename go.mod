@@ -1,4 +1,4 @@
-module github.com/tiennm99dev/usefulhacks
+module github.com/tiennm99/usefulhacks
 
 go 1.27.4
 

@@ -1,5 +1,5 @@
 title: Useful Hacks
-baseURL: https://tiennm99dev.github.io/usefulhacks/
+baseURL: https://tiennm99.github.io/usefulhacks/
 enableGitInfo: true
 enableRobotsTXT: true
 
@@ -68,7 +68,7 @@ menu:
         type: search
     - name: GitHub
       weight: 6
-      url: https://github.com/tiennm99dev/usefulhacks
+      url: https://github.com/tiennm99/usefulhacks
       params:
         icon: github
 
@@ -100,7 +100,7 @@ params:
 
   editURL:
     enable: true
-    base: https://github.com/tiennm99dev/usefulhacks/edit/main/content
+    base: https://github.com/tiennm99/usefulhacks/edit/main/content
 
   toc:
     displayTags: true
@@ -135,7 +135,7 @@ params:
     enable: true
     type: giscus
     giscus:
-      repo: tiennm99dev/usefulhacks
+      repo: tiennm99/usefulhacks
       repoId: R_kgDOVwM01w
       category: Announcements
       categoryId: DIC_kwDOVwM0184DLQA1
